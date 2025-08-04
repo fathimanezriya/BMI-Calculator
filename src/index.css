@@ -1,0 +1,32 @@
+ .bmi-card {
+      max-width: 350px;
+      margin: 50px auto;
+      padding: 30px;
+      box-shadow: 0 4px 12px rgba(157, 50, 50, 0.1);
+      border-radius: 12px;
+    }
+
+    .slider {
+      width: 100%;
+    }
+
+    .calculate-btn {
+      background-color: #c800c8;
+      color: white;
+      border: none;
+    }
+
+    .calculate-btn:hover {
+      background-color: #a000a0;
+    }
+
+    .bmi-result {
+      margin-top: 15px;
+      font-weight: 600;
+      font-size: 1.2rem;
+    }
+
+    input[type=number] {
+      width: 70px;
+      text-align: center;
+    }
